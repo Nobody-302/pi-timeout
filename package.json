@@ -1,0 +1,50 @@
+{
+  "name": "pi-shell-timeout",
+  "version": "0.1.0",
+  "description": "Gives bash and powershell calls a default time limit, so a hanging command cannot block the session",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nobody-302",
+  "homepage": "https://github.com/Nobody-302/pi-shell-timeout#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nobody-302/pi-shell-timeout.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nobody-302/pi-shell-timeout/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "bash",
+    "powershell",
+    "timeout"
+  ],
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
