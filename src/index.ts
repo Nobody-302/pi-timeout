@@ -1,5 +1,5 @@
 /**
- * shell-timeout — default time limit for the built-in bash and powershell tools.
+ * timeout — default time limit for the built-in bash and powershell tools.
  *
  * They have no default timeout, so a command that hangs blocks the
  * session until someone cancels it. This gives every call that does not

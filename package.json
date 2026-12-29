@@ -1,17 +1,17 @@
 {
-  "name": "pi-shell-timeout",
+  "name": "pi-timeout",
   "version": "0.1.0",
-  "description": "Gives bash and powershell calls a default time limit, so a hanging command cannot block the session",
+  "description": "Stops shell commands that hang: a default time limit for Pi's bash and powershell tools",
   "type": "module",
   "license": "MIT",
   "author": "Nobody-302",
-  "homepage": "https://github.com/Nobody-302/pi-shell-timeout#readme",
+  "homepage": "https://github.com/Nobody-302/pi-timeout#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Nobody-302/pi-shell-timeout.git"
+    "url": "git+https://github.com/Nobody-302/pi-timeout.git"
   },
   "bugs": {
-    "url": "https://github.com/Nobody-302/pi-shell-timeout/issues"
+    "url": "https://github.com/Nobody-302/pi-timeout/issues"
   },
   "keywords": [
     "pi-package",
